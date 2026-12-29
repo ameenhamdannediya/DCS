@@ -1,0 +1,10 @@
+a = int(input("enetr a number "))
+b = int(input("enetr another number "))
+
+print("addition = ", a+b)
+print("sub = ", a-b)
+print("multplication = ", a*b)
+print("division = ", a/b)
+print("floor devisor = ", a//b)
+print("modulus = ", a%b)
+print("exponential = ", a**b)
