@@ -10,3 +10,5 @@ this is some projects i done as part of my degree , it might be some very basic 
 - [Raptor](https://github.com/ameenhamdannediya/DCS/tree/raptor)
 - [C](https://github.com/ameenhamdannediya/DCS/tree/C)
 - [C-DSA](https://github.com/ameenhamdannediya/DCS/tree/C-DSA)
+- [C-DSA](https://github.com/ameenhamdannediya/DCS/tree/Py)
+- [C-DSA](https://github.com/ameenhamdannediya/DCS/tree/SQL)
